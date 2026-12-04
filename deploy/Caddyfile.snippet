@@ -1,0 +1,7 @@
+# Bloco para integrar no Caddyfile existente da VPS:
+# Conecte o container remake-frontend na rede do seu Caddy (ou faça proxy para APP_PORT).
+
+rpg.seudominio.com {
+    encode zstd gzip
+    reverse_proxy remake-frontend:80
+}
